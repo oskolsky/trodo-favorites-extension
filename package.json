@@ -1,6 +1,6 @@
 {
     "name": "trodo-favorites-extension",
-    "version": "1.0.1",
+    "version": "1.0.2",
     "description": "Chrome extension for saving favorite products from Trodo.",
     "type": "module",
     "scripts": {
