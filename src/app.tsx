@@ -1,10 +1,10 @@
 import { useEffect, useState } from 'react'
 
-import { AddFavoriteButton } from '@/components/add-favorite-button'
 import { FavoritesList } from '@/components/favorites-list/favorites-list'
 import { Footer } from '@/components/footer'
 import { Header } from '@/components/header'
 import { Loader } from '@/components/loader'
+import { SaveFavoriteButton } from '@/components/save-favorite-button'
 import { getActiveTabProduct } from '@/utils/active-tab'
 import { getFavoriteId } from '@/utils/helpers/favorites'
 import { addFavorite, getFavorites, removeFavorite } from '@/utils/storage/favorites'
@@ -47,7 +47,7 @@ export const App = () => {
         }
     }, [])
 
-    const handleAddFavorite = async () => {
+    const handleSaveFavorite = async () => {
         if (!currentProduct) {
             return
         }
@@ -55,7 +55,7 @@ export const App = () => {
         try {
             setItems(await addFavorite(currentProduct))
         } catch (error) {
-            console.error('Failed to add favorite', error)
+            console.error('Failed to save favorite', error)
         }
     }
 
@@ -76,7 +76,7 @@ export const App = () => {
             ) : (
                 <div>
                     {currentProduct ? (
-                        <AddFavoriteButton isSaved={isCurrentProductSaved} onClick={handleAddFavorite} />
+                        <SaveFavoriteButton isSaved={isCurrentProductSaved} onSave={handleSaveFavorite} />
                     ) : (
                         <div className="h-4" />
                     )}

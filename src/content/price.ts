@@ -1,10 +1,10 @@
-export type ParsedPrice = {
+type ParsedPrice = {
     currency: string
     value: number
 }
 
 // Currencies of Trodo markets. Longer symbols come first, so "Kč" is not read as something shorter.
-const CURRENCY_SYMBOLS = ['Kč', 'zł', 'kr', 'Ft', 'lei', '€', '$', '£']
+const CURRENCY_SYMBOLS = ['Kč', 'zł', 'kr', '€', '$', '£']
 
 const CURRENCY_CODE_PATTERN = /\b(AED|CZK|DKK|EUR|GBP|NOK|PLN|SEK|USD)\b/
 

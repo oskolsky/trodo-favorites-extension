@@ -1,12 +1,12 @@
 import { useSinglePress } from '@/utils/hooks/use-single-press'
 
-type AddFavoriteButtonProps = {
+type SaveFavoriteButtonProps = {
     isSaved: boolean
-    onClick: () => Promise<void>
+    onSave: () => Promise<void>
 }
 
-export const AddFavoriteButton = ({ isSaved, onClick }: AddFavoriteButtonProps) => {
-    const handleSave = useSinglePress(onClick)
+export const SaveFavoriteButton = ({ isSaved, onSave }: SaveFavoriteButtonProps) => {
+    const handleSave = useSinglePress(onSave)
 
     return (
         <div className="px-5 py-4">

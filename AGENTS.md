@@ -58,7 +58,7 @@ The owner's `ts-react-code-style` skill applies, adapted to a web extension with
 - Imports: React, third-party, `@/` aliases, relative. Prettier sorts them.
 - Components: props type `<Component>Props` right above the component; prop order data, booleans, callbacks; handlers `handle<Action>`, callback props `on<Action>`; `condition ? <X /> : null`, never `&&`; keys with a prefix (`` `favorite-${item.id}` ``).
 - Buttons with async handlers use `useSinglePress`, so a double click does not run the action twice.
-- Colors: Tailwind theme tokens from `index.css` (`accent`, `accent-hover`, `badge`) and Tailwind grays, no hex values in components.
+- Colors: only the theme tokens from `index.css` (`text`, `text-secondary`, `divider`, `accent`, `accent-hover`, `badge`), no Tailwind palette colors and no hex values in components.
 - Every `if` has braces and blank lines around it (ESLint `curly`, `padding-line-between-statements`).
 - `catch (error)` always; awaited actions log `console.error('Failed to <action>', error)`.
 - Comments explain why, not what. No commented-out code.

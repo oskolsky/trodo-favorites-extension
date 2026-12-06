@@ -33,11 +33,9 @@ We do not share, sell, or transmit any user data to third parties.
 
 ## Permissions Used
 
-The extension may request the following permissions:
-
-- **storage** — to store favorite products locally
-- **activeTab** — to access the current Trodo page
-- **host permissions (Trodo store domains)** — to read product information from product pages of Trodo stores
+- **storage**: to store favorite products locally.
+- **activeTab**: to access the current Trodo page.
+- **host permissions (Trodo store domains)**: to read product information from product pages of Trodo stores.
 
 These permissions are used only for the core functionality of the extension.
 
@@ -51,6 +49,4 @@ This Privacy Policy may be updated from time to time. Any changes will be reflec
 
 ## Contact
 
-If you have any questions, please contact:
-
-**Email:** oskolsky.maxim@gmail.com
+If you have any questions, please contact [oskolsky.maxim@gmail.com](mailto:oskolsky.maxim@gmail.com).
