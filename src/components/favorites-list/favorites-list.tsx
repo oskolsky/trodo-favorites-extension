@@ -13,8 +13,9 @@ export const FavoritesList = ({ items, onRemove }: FavoritesListProps) => {
         return <FavoritesListEmptyState />
     }
 
+    // Chrome caps a popup at 600 px; the header, button and footer take the rest.
     return (
-        <div className="max-h-112.5 overflow-y-auto px-5">
+        <div className="max-h-100 overflow-y-auto px-5">
             {items.map(item => (
                 <FavoritesListItem key={`favorite-${item.id}`} item={item} onRemove={onRemove} />
             ))}

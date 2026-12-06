@@ -27,6 +27,8 @@ export const parseFavoriteProduct = (value: unknown): FavoriteProduct | null => 
         ...(oldPrice === undefined ? {} : { oldPrice }),
         currency: readString(value.currency),
         url,
+        // Version 1.0.1 did not store the save date.
+        savedAt: readString(value.savedAt),
     }
 }
 

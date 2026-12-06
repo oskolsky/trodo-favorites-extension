@@ -1,9 +1,19 @@
 @import '@fontsource-variable/inter';
 @import 'tailwindcss';
 
+/* Colors and type follow trodo.com, so the popup feels like part of the store. */
 @theme {
     --font-sans: 'Inter Variable', sans-serif;
-    --color-accent: #0077c7;
-    --color-accent-hover: #0063b4;
+    --color-accent: #0063b4;
+    --color-accent-hover: #004f90;
     --color-badge: #de3618;
+    --color-text: #212b36;
+    --color-text-secondary: #637381;
+    --color-divider: #e6e9ec;
+}
+
+@layer base {
+    body {
+        @apply text-sm leading-5 text-text antialiased;
+    }
 }

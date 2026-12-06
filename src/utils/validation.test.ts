@@ -11,11 +11,18 @@ const VALID_ITEM = {
     oldPrice: 36,
     currency: '€',
     url: 'https://www.trodo.com/bosch-wiper-blades',
+    savedAt: '2026-12-06T10:00:00.000Z',
 }
 
 describe('parseFavoriteProduct', () => {
-    it('reads an item saved by version 1.0.1 and drops the derived discount', () => {
-        expect(parseFavoriteProduct({ ...VALID_ITEM, discountPercent: 13 })).toEqual(VALID_ITEM)
+    it('keeps a valid item as is', () => {
+        expect(parseFavoriteProduct(VALID_ITEM)).toEqual(VALID_ITEM)
+    })
+
+    it('reads an item saved by version 1.0.1, without a save date and with the derived discount', () => {
+        const itemFromVersion101 = { ...VALID_ITEM, savedAt: undefined, discountPercent: 13 }
+
+        expect(parseFavoriteProduct(itemFromVersion101)).toEqual({ ...VALID_ITEM, savedAt: '' })
     })
 
     it('gives an item without an ID its URL as the ID', () => {

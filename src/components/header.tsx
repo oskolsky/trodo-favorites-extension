@@ -14,7 +14,7 @@ export const Header = ({ count }: HeaderProps) => {
                 </a>
 
                 <div className="flex items-center gap-2">
-                    <span className="text-sm font-semibold text-gray-800">Favorites</span>
+                    <span className="text-sm font-semibold">Favorites</span>
 
                     {count > 0 ? (
                         <span className="flex h-5 min-w-5 items-center justify-center rounded-full bg-badge px-1 text-xs font-semibold text-white">
@@ -24,7 +24,7 @@ export const Header = ({ count }: HeaderProps) => {
                 </div>
             </div>
 
-            <hr className="border-gray-300" />
+            <hr className="border-divider" />
         </div>
     )
 }

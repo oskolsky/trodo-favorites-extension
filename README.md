@@ -1,6 +1,6 @@
 # Trodo Favorites
 
-A Chrome extension that saves products from [Trodo.com](https://www.trodo.com) to a favorites list.
+A Chrome extension that saves products from [Trodo](https://www.trodo.com) stores to a favorites list. It works on every Trodo domain: trodo.com, trodo.ae, trodo.cz, trodo.de, trodo.dk, trodo.ee, trodo.es, trodo.fi, trodo.fr, trodo.it, trodo.lt, trodo.lv, trodo.nl, trodo.pl, trodo.pt, trodo.se and eurodel.no.
 
 This is an independent extension. It is not made, endorsed or supported by Trodo.
 
@@ -8,8 +8,8 @@ This is an independent extension. It is not made, endorsed or supported by Trodo
 
 ## Features
 
-- Saves products from Trodo product pages in one click
-- Shows the image, product ID and price of each saved product
+- Saves products from product pages of every Trodo store in one click
+- Shows the image, price and save date of each saved product
 - Updates a product that is already saved instead of adding a duplicate
 - Keeps everything in the browser (`chrome.storage.local`), there is no backend
 
@@ -34,9 +34,9 @@ After a rebuild, press the reload button on the extension card and reload open T
 
 ### Usage
 
-1. Open a product page on Trodo.com.
+1. Open a product page on any Trodo store.
 2. Click the extension icon.
-3. Press **Add to Favorites**. Adding a saved product again refreshes its data.
+3. Press **Add to Favorites**, or **Update in Favorites** if the product is already saved.
 4. Open or remove saved products from the list.
 
 ### Scripts

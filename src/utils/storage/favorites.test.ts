@@ -44,6 +44,7 @@ describe('addFavorite', () => {
 
         expect(items.map(item => item.id)).toEqual(['1', '2'])
         expect(items[0].name).toBe('renamed')
+        expect(Number.isNaN(new Date(items[0].savedAt).getTime())).toBe(false)
     })
 
     it('keeps two products without a Trodo ID apart', async () => {

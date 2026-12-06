@@ -12,6 +12,8 @@ export default defineConfig({
         rollupOptions: {
             input: {
                 popup: 'index.html',
+                'how-it-works': 'pages/how-it-works.html',
+                'privacy-policy': 'pages/privacy-policy.html',
                 content: 'src/content/content-script.ts',
             },
             output: {

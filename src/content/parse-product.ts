@@ -39,7 +39,7 @@ const readText = (selector: string) => {
     return document.querySelector(selector)?.textContent?.trim() ?? ''
 }
 
-// The src property is absolute, the popup cannot resolve a relative src attribute against trodo.com.
+// The src property is absolute, the popup cannot resolve a relative src attribute against the store domain.
 const getImageUrl = () => {
     const image = document.querySelector<HTMLImageElement>(IMAGE_SELECTOR)
 

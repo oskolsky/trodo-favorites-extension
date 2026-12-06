@@ -2,9 +2,11 @@ import { useEffect, useState } from 'react'
 
 import { AddFavoriteButton } from '@/components/add-favorite-button'
 import { FavoritesList } from '@/components/favorites-list/favorites-list'
+import { Footer } from '@/components/footer'
 import { Header } from '@/components/header'
 import { Loader } from '@/components/loader'
 import { getActiveTabProduct } from '@/utils/active-tab'
+import { getFavoriteId } from '@/utils/helpers/favorites'
 import { addFavorite, getFavorites, removeFavorite } from '@/utils/storage/favorites'
 import type { FavoriteProduct, Product } from '@/utils/types'
 
@@ -12,6 +14,9 @@ export const App = () => {
     const [currentProduct, setCurrentProduct] = useState<Product | null>(null)
     const [items, setItems] = useState<FavoriteProduct[]>([])
     const [isLoading, setIsLoading] = useState(true)
+
+    const currentProductId = currentProduct ? getFavoriteId(currentProduct) : null
+    const isCurrentProductSaved = items.some(item => item.id === currentProductId)
 
     useEffect(() => {
         let isCancelled = false
@@ -63,17 +68,23 @@ export const App = () => {
     }
 
     return (
-        <div className="w-94.5 bg-white text-gray-900">
+        <div className="w-94.5 bg-white">
             <Header count={items.length} />
 
             {isLoading ? (
                 <Loader />
             ) : (
                 <div>
-                    {currentProduct ? <AddFavoriteButton onClick={handleAddFavorite} /> : <div className="h-5" />}
+                    {currentProduct ? (
+                        <AddFavoriteButton isSaved={isCurrentProductSaved} onClick={handleAddFavorite} />
+                    ) : (
+                        <div className="h-4" />
+                    )}
                     <FavoritesList items={items} onRemove={handleRemoveFavorite} />
                 </div>
             )}
+
+            <Footer />
         </div>
     )
 }

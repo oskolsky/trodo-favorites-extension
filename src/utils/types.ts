@@ -13,6 +13,7 @@ export type Product = {
 
 export type FavoriteProduct = Product & {
     id: string
+    savedAt: string
 }
 
 // Messages

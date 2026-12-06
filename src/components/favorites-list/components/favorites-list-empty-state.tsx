@@ -5,16 +5,19 @@ export const FavoritesListEmptyState = () => {
     const trodoUrl = buildTrackedUrl(TRODO_URL)
 
     return (
-        <div className="flex flex-col items-center justify-center px-5 pt-7 pb-12 text-center text-gray-500">
-            <div className="mb-4">
-                <a href={trodoUrl} target="_blank" rel="noreferrer">
-                    <img src="/icons/128.png" alt="Trodo" className="size-12" />
-                </a>
-            </div>
-            <p className="mb-1 text-sm font-medium">No favorites yet</p>
-            <p className="text-xs">
+        <div className="flex flex-col items-center px-5 pt-6 pb-10 text-center">
+            <a href={trodoUrl} target="_blank" rel="noreferrer" className="mb-4">
+                <img src="/icons/128.png" alt="Trodo" className="size-12" />
+            </a>
+            <p className="mb-1 font-semibold">No favorites yet</p>
+            <p className="text-text-secondary">
                 Open a product page on{' '}
-                <a href={trodoUrl} target="_blank" rel="noreferrer" className="text-blue-500 hover:underline">
+                <a
+                    href={trodoUrl}
+                    target="_blank"
+                    rel="noreferrer"
+                    className="font-medium text-accent hover:text-accent-hover"
+                >
                     Trodo.com
                 </a>{' '}
                 and <br /> click “Add to Favorites” in the extension.

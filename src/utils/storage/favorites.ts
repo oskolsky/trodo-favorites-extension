@@ -24,7 +24,7 @@ export const addFavorite = (product: Product) => {
         const url = normalizeProductUrl(product.url)
         const id = getFavoriteId({ productId: product.productId, url })
 
-        return [{ ...product, id, url }, ...items.filter(item => item.id !== id)]
+        return [{ ...product, id, url, savedAt: new Date().toISOString() }, ...items.filter(item => item.id !== id)]
     })
 }
 

@@ -18,7 +18,7 @@ export const getActiveTabProduct = async (): Promise<Product | null> => {
 
         return response?.product ?? null
     } catch (error) {
-        // Expected outside trodo.com and in tabs opened before the extension was installed.
+        // Expected outside Trodo stores and in tabs opened before the extension was installed.
         return null
     }
 }
