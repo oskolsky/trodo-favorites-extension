@@ -1,5 +1,4 @@
 node_modules/
 dist/
-
-src/locales/*/*.ts
-*.mdx
+public/
+package-lock.json

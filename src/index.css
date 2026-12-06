@@ -1,7 +1,9 @@
-@import url("https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700&display=swap");
-@import "tailwindcss";
+@import '@fontsource-variable/inter';
+@import 'tailwindcss';
 
-:root {
-  --font-inter: "Inter", sans-serif;
-  --font-sans: var(--font-inter);
+@theme {
+    --font-sans: 'Inter Variable', sans-serif;
+    --color-accent: #0077c7;
+    --color-accent-hover: #0063b4;
+    --color-badge: #de3618;
 }
