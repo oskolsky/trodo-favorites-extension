@@ -2,6 +2,8 @@
 
 Chrome extension (Manifest V3) that saves products from www.trodo.com to a favorites list. No backend, all data stays in `chrome.storage.local`.
 
+The extension is unofficial and not affiliated with Trodo. It keeps the name, icon and logo of the published versions; the README, privacy policy and store listing say that the extension is independent, keep these notes.
+
 ## Product overview
 
 - The popup shows the favorites list and, on a Trodo product page, an **Add to Favorites** button. Adding a saved product again refreshes it and moves it to the top.

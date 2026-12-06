@@ -1,10 +1,10 @@
 # Privacy Policy for Trodo Favorites Extension
 
-**Last updated:** 2026-04-02
+**Last updated:** 2026-12-06
 
 ## Overview
 
-Trodo Favorites Extension is a browser extension that allows users to save and manage a list of favorite products from the Trodo website.
+Trodo Favorites Extension is a browser extension that allows users to save and manage a list of favorite products from the Trodo website. It is an independent extension and is not affiliated with, endorsed or supported by Trodo.
 
 ## Data Collection
 

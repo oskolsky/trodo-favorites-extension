@@ -2,6 +2,8 @@
 
 A Chrome extension that saves products from [Trodo.com](https://www.trodo.com) to a favorites list.
 
+This is an independent extension. It is not made, endorsed or supported by Trodo.
+
 [![Main Screenshot](./public/screenshots/main.png)](./public/screenshots/main.png)
 
 ## Features
