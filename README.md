@@ -1,66 +1,61 @@
-# 🛒 Trodo Favorites Extension
+# Trodo Favorites
 
-A simple Chrome Extension that allows you to save and manage favorite products from Trodo.
+A Chrome extension that saves products from [Trodo](https://www.trodo.com) stores to a favorites list. It works on every Trodo domain: trodo.com, trodo.ae, trodo.cz, trodo.de, trodo.dk, trodo.ee, trodo.es, trodo.fi, trodo.fr, trodo.it, trodo.lt, trodo.lv, trodo.nl, trodo.pl, trodo.pt, trodo.se and eurodel.no.
+
+This is an independent extension. It is not made, endorsed or supported by Trodo.
 
 [![Main Screenshot](./public/screenshots/main.png)](./public/screenshots/main.png)
 
-## ✨ Features
+## Features
 
-- Save products directly from Trodo pages
-- View your favorites in a clean popup UI
-- Displays product image, price, and discount
-- Stores data locally in the browser (no backend)
-- Shows total price and item count
-- Prevents duplicate entries
+- Saves products from product pages of every Trodo store in one click
+- Shows the image, price and save date of each saved product
+- Updates a product that is already saved instead of adding a duplicate
+- Keeps everything in the browser (`chrome.storage.local`), there is no backend
 
----
+## Development
 
-## 🚀 Installation (Development)
-
-### 1. Clone the repository
+### Setup
 
 ```bash
-git clone https://github.com/your-username/trodo-favorites-extension.git
+git clone https://github.com/oskolsky/trodo-favorites-extension.git
 cd trodo-favorites-extension
-```
-
-### 2. Install dependencies
-
-```bash
 npm install
-```
-
-### 3. Build the extension
-
-```bash
 npm run build
 ```
 
-### 4. Load the extension in Chrome
+Then load the extension in Chrome:
 
-1. Open Chrome and navigate to `chrome://extensions`
-2. Enable "Developer mode"
-3. Click "Load unpacked"
-4. Select the `dist` folder from the project directory
+1. Open `chrome://extensions`.
+2. Turn on **Developer mode**.
+3. Click **Load unpacked** and select the `dist` folder.
 
-### 5. Usage
+After a rebuild, press the reload button on the extension card and reload open Trodo tabs, because pages keep the old content script until they are reloaded.
 
-1. Open any product page on Trodo.com
-2. Click the extension icon
-3. Add the product to favorites
-4. Add the product to favorites
+### Usage
 
-### 6. Tech Stack
+1. Open a product page on any Trodo store.
+2. Click the extension icon.
+3. Press **Add to Favorites**, or **Update in Favorites** if the product is already saved.
+4. Open or remove saved products from the list.
 
-1. React
-2. TypeScript
-3. Vite
-4. Tailwind CSS
-5. Chrome Extension Manifest V3
+### Scripts
 
-### 7. Privacy
+| Command             | What it does                                         |
+| ------------------- | ---------------------------------------------------- |
+| `npm run dev`       | Popup on the Vite dev server, without extension APIs |
+| `npm run build`     | Production build into `dist`                         |
+| `npm run typecheck` | TypeScript check                                     |
+| `npm run lint`      | ESLint                                               |
+| `npm run format`    | Prettier                                             |
+| `npm test`          | Vitest                                               |
 
-This extension does not collect or transmit any user data.
-All data is stored locally in the browser.
+### Tech stack
 
-See [Privacy Policy](./privacy-policy.md) for more details.
+React, TypeScript, Vite, Tailwind CSS, Vitest, Chrome Extension Manifest V3.
+
+Project structure and code rules are described in [AGENTS.md](./AGENTS.md).
+
+## Privacy
+
+Trodo Favorites does not collect or send user data. Everything is stored locally in the browser. See the [Privacy Policy](./privacy-policy.md).
